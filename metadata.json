@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TranspoLogix",
+  "description": "A comprehensive web application for managing transport and logistics activities. This application allows for the management of referential data, order entry, transport execution tracking, and provides advanced consultation and analytics dashboards. Originally conceived as a desktop application, this web-based version offers a modern, responsive, and accessible interface for all your logistics needs.",
+  "requestFramePermissions": []
+}
